@@ -1,0 +1,11 @@
+# Local dataset (download from Kaggle; do not commit)
+data/
+
+# Legacy backup notebook
+sentiment_Analysis.ipynb
+
+# Python / Jupyter temporary files
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
